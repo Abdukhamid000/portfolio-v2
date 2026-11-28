@@ -14,52 +14,25 @@ type Entry = {
 
 const ENTRIES: Entry[] = [
   {
-    company: "Linear",
-    role: "Senior Design Engineer",
-    period: "Mar 2024 – Present",
-    slug: "linear",
-    brand: "#5E6AD2",
+    company: "Longhorn Logistics Group",
+    role: "Frontend Developer",
+    period: "Jan 2025 – Sep 2026",
+    slug: "longhorn.jpeg",
+    brand: "#1F4E79",
   },
   {
-    company: "Vercel",
-    role: "Product Designer",
-    period: "Aug 2022 – Feb 2024",
-    slug: "vercel",
-    brand: "#0a0a0a",
+    company: "IT Park",
+    role: "Frontend Developer",
+    period: "Mart 2024 - Jan 2025",
+    slug: "it-park.png",
+    brand: "#00A3E0",
   },
   {
-    company: "Stripe",
-    role: "Design Engineer",
-    period: "Jun 2021 – Jul 2022",
-    slug: "stripe",
-    brand: "#635BFF",
-  },
-  {
-    company: "Figma",
-    role: "UI Engineer",
-    period: "Sep 2019 – May 2021",
-    slug: "figma",
-    brand: "#A259FF",
-  },
-  {
-    company: "Notion",
-    role: "Product Designer",
-    period: "Jan 2018 – Aug 2019",
-    slug: "notion",
-    brand: "#111111",
-  },
-  {
-    company: "Airbnb",
-    role: "Design Intern",
-    period: "May 2017 – Dec 2017",
-    slug: "airbnb",
-    brand: "#FF5A5F",
-  },
-  {
-    company: "Freelance",
-    role: "Designer & Developer",
-    period: "2015 – 2017",
-    brand: "#0AE448",
+    company: "UIC Group",
+    role: "Frontend Developer",
+    period: "Feb 2023 - Mar 2024",
+    slug: "uic.jpeg",
+    brand: "#E30613",
   },
 ];
 
@@ -179,11 +152,11 @@ function CompanyLogo({ entry }: { entry: Entry }): ReactNode {
     >
       {entry.slug ? (
         <img
-          src={`https://cdn.simpleicons.org/${entry.slug}`}
+          src={`/${entry.slug}`}
           alt=""
           width={24}
           height={24}
-          className="h-6 w-6"
+          className="h-8 w-8"
           draggable={false}
         />
       ) : (

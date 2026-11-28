@@ -1,6 +1,4 @@
-import { Education } from "@/components/about/education";
 import { Experience } from "@/components/about/experience";
-import { PolaroidStrip } from "@/components/about/polaroid-strip";
 import { Skills } from "@/components/about/skills";
 import { Stack } from "@/components/about/stack";
 import { ContactCard } from "@/components/contact/contact-card";
@@ -18,25 +16,66 @@ export const metadata: Metadata = createMetadata({
 export default function AboutPage(): ReactNode {
   return (
     <main id="main-content" className="flex flex-1 flex-col">
-      <section className="mx-auto w-full max-w-312 pt-40 sm:pt-56">
+      {/* <section className="mx-auto w-full max-w-312 pt-40 sm:pt-56">
         <PolaroidStrip />
-      </section>
+      </section> */}
 
       <section className="mx-auto w-full max-w-160 px-6 pt-20 pb-16 sm:px-10 sm:pt-28 sm:pb-24">
         <FadeIn delay={0.5}>
-          <div className="rounded-4xl border border-foreground/5 bg-foreground/1.5 p-8 sm:p-12 dark:bg-foreground/3">
-            <h1 className="font-serif text-[1.75rem] font-medium tracking-tight text-foreground sm:text-[2rem]">
-              Hello! I&rsquo;m <span className="border-b border-foreground/30 pb-0.5">Josh Mercer</span>.
+          <div className="border-foreground/5 bg-foreground/1.5 dark:bg-foreground/3 rounded-4xl border p-8 sm:p-12">
+            <h1 className="text-foreground font-serif text-[1.75rem] font-medium tracking-tight sm:text-[2rem]">
+              Hello! I&rsquo;m{" "}
+              <span className="border-foreground/30 border-b pb-0.5">
+                Abduhamid
+              </span>
+              .
             </h1>
-            <div className="mt-8 space-y-6 text-[17px] leading-[1.7] tracking-tight text-foreground/75 sm:text-[18px]">
+            <div className="text-foreground/75 mt-8 space-y-6 text-[17px] leading-[1.7] tracking-tight sm:text-[18px]">
               <p>
-                A <strong className="font-semibold text-foreground">product designer and frontend engineer</strong> passionate about building intuitive, human-centered digital experiences. With a background in <strong className="font-semibold text-foreground">visual craft</strong> and <strong className="font-semibold text-foreground">interaction design</strong>, I bring a unique blend of design thinking and technical execution to every project.
+                A{" "}
+                <strong className="text-foreground font-semibold">
+                  front-end developer
+                </strong>{" "}
+                with 3.5+ years of experience building web applications in{" "}
+                <strong className="text-foreground font-semibold">
+                  React, Vue.js, and TypeScript
+                </strong>
+                . I specialize in{" "}
+                <strong className="text-foreground font-semibold">
+                  interactive maps and data-intensive interfaces
+                </strong>
+                , and I&rsquo;m comfortable on the backend too—Node.js,
+                Express.js/NestJS, and SQL—so I can own a feature from API to
+                pixel.
               </p>
               <p>
-                My journey into design began when I realized how often good user experience was missing from powerful tools. That led me to embrace <strong className="font-semibold text-foreground">user-centered design</strong> as both a mindset and a craft, one that balances clarity, creativity, and functionality.
+                My interest in this work started with the tools that run real
+                operations. I gravitated toward products where interface quality
+                directly affects how fast someone can act—dispatch boards,{" "}
+                <strong className="text-foreground font-semibold">
+                  fleet tracking, compliance logs
+                </strong>
+                . That pulled me toward{" "}
+                <strong className="text-foreground font-semibold">
+                  performant, data-heavy UIs
+                </strong>
+                : virtualized tables, real-time updates, and maps that stay
+                responsive at scale.
               </p>
               <p>
-                Currently leading design at small product teams shipping software for <strong className="font-semibold text-foreground">creative professionals</strong>, I&rsquo;m always looking for opportunities to <strong className="font-semibold text-foreground">shape thoughtful interfaces and build scalable design systems</strong>.
+                Currently at{" "}
+                <strong className="text-foreground font-semibold">
+                  Longhorn Logistics Group
+                </strong>
+                , I&rsquo;m building a real-time driver-tracking system that
+                processes GPS updates for 1,000+ drivers and migrating a legacy
+                Vue.js application to React. I&rsquo;m always looking for
+                opportunities to{" "}
+                <strong className="text-foreground font-semibold">
+                  build fast, maintainable interfaces that make complex data
+                  feel simple
+                </strong>
+                .
               </p>
             </div>
           </div>
@@ -47,7 +86,7 @@ export default function AboutPage(): ReactNode {
         <FadeIn delay={0.1}>
           <div className="flex flex-col gap-10">
             <Experience />
-            <Education />
+            {/* <Education /> */}
             <Skills />
             <Stack />
           </div>

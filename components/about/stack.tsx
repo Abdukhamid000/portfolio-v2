@@ -12,22 +12,22 @@ type Chip = {
 };
 
 const CHIPS: Chip[] = [
-  {
-    label: "Figma",
-    slug: "figma",
-    bg: "#1f1f1f",
-    fg: "#ffffff",
-    iconUrl: "https://svgl.app/library/figma.svg",
-  },
-  { label: "React", slug: "react", bg: "#1FB6CB", fg: "#ffffff" },
-  { label: "Next.js", slug: "nextdotjs", bg: "#1f1f1f", fg: "#ffffff" },
-  { label: "TypeScript", slug: "typescript", bg: "#2F74C0", fg: "#ffffff" },
-  { label: "shadcn/ui", slug: "shadcnui", bg: "#5b54ff", fg: "#ffffff" },
-  { label: "Cursor", slug: "cursor", bg: "#111111", fg: "#ffffff" },
-  { label: "GSAP", slug: "gsap", bg: "#0AE448", fg: "#0a0a0a" },
-  { label: "GitHub", slug: "github", bg: "#181717", fg: "#ffffff" },
-  { label: "Vercel", slug: "vercel", bg: "#0a0a0a", fg: "#ffffff" },
-  { label: "Tailwind CSS", slug: "tailwindcss", bg: "#2BBCF5", fg: "#ffffff" },
+  { label: "React", slug: "react", bg: "#61DAFB", fg: "#0F172A" },
+  { label: "Vue.js", slug: "vuedotjs", bg: "#42B883", fg: "#0F172A" },
+  { label: "Node.js", slug: "nodedotjs", bg: "#5FA04E", fg: "#0F172A" },
+  { label: "Nest.js", slug: "nestjs", bg: "#E0234E", fg: "#FFFFFF" },
+  { label: "Redux", slug: "redux", bg: "#764ABC", fg: "#FFFFFF" },
+  { label: "Pinia", slug: "pinia", bg: "#FFD859", fg: "#1A1A1A" },
+  { label: "Drizzle", slug: "drizzle", bg: "#C5F74F", fg: "#111111" },
+  { label: "Docker", slug: "docker", bg: "#1D63ED", fg: "#FFFFFF" },
+
+  { label: "Next.js", slug: "nextdotjs", bg: "#18181B", fg: "#FFFFFF" },
+  { label: "TypeScript", slug: "typescript", bg: "#3178C6", fg: "#FFFFFF" },
+  { label: "shadcn/ui", slug: "shadcnui", bg: "#5B54FF", fg: "#FFFFFF" },
+  { label: "Cursor", slug: "cursor", bg: "#111111", fg: "#FFFFFF" },
+  { label: "Tailwind CSS", slug: "tailwindcss", bg: "#38BDF8", fg: "#082F49" },
+
+  // { label: "GSAP", slug: "gsap", bg: "#0AE448", fg: "#0a0a0a" },
 ];
 
 const CHIP_RADIUS = 14;
@@ -269,7 +269,7 @@ export function Stack(): ReactNode {
 function ChipPill({ chip }: { chip: Chip }): ReactNode {
   return (
     <div
-      className="dark:ring-1 dark:ring-white/15 inline-flex items-center gap-2 p-1 pr-2 text-[15px] font-medium tracking-tight sm:text-[16px]"
+      className="inline-flex items-center gap-2 p-1 pr-2 text-[15px] font-medium tracking-tight sm:text-[16px] dark:ring-1 dark:ring-white/15"
       style={{
         backgroundColor: chip.bg,
         color: chip.fg,
